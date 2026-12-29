@@ -63,7 +63,7 @@ When I talked through these memories with GPT, it said:
 
 Writing this, I feel that when you do something purely instrumentally — a project taken on just to get promoted — that one thing is often the only return you ever get. I remember my years at Alibaba, when the anxiety of the promotion game kept me tossing and turning at night; I even broke down crying in front of my wife more than once. In an environment like that, the moment your eyes lock onto the outcome, the joy of doing the work disappears. By contrast, the things built out of genuine curiosity and enthusiasm often bring unexpected returns far beyond the satisfaction of making them. What is a shame is that lately I seem to lack the energy to pursue many things like that — like an appetite that has quietly dulled.
 
-Right now, the one real pleasure left in my job — and the main reason I am still here — is having a few relatively stable areas where I can work on problems I find interesting and that actually produce results, free from promotion anxiety and without obsessing over financial upside. Younger engineers have a creative energy that lets them do things better than I can. My role seems to be little more than keeping them pointed in a good direction and nudging them when things drift; I mostly help shape the approach, the framing, and the story, then hand the execution to them. If it works out, wonderful; if it doesn't, I don't force it — we look for a better path together. They are just like I used to be: their whole emotional weather rises and falls with the work and its metrics — happy when the results are good, downcast when they aren't.
+What gives me the greatest satisfaction at work now — and the main reason I have kept going through years of intense pace — is having a few relatively stable areas where I can work on things I find genuinely interesting and impactful, with far less of the promotion-game anxiety and the distortions it brings. Instead, there is more room to debate direction together, try fresh technologies boldly, and leave space for younger engineers to shine. Their creativity is remarkable, and they often build things better than I could have imagined; even when an experiment falls short, I rarely fault them — watching their moods rise and fall with a single result always reminds me of myself many years ago. It is just that my own emotions no longer swing up and down the way they used to.
 
 <div class="photo-grid photo-grid--3">
   <img src="{{ site.baseurl }}/images/2026-12-21-year-end-ten-years-and-gpt/img-7037.jpg" alt="Theater screening of The Shawshank Redemption: Brooks Hatlen on the bus after parole" loading="lazy" />
@@ -101,7 +101,7 @@ GPT is remarkably good at empathy:
 
 GPT even checked in to ask whether I was actually feeling depressed or having thoughts of ending my life. I told it no — I was just reflecting on the meaning and complexity of a life, on marching forward along a pre-drawn track of worldly success until you simply can't climb any higher. And it offered a surprisingly philosophical reply:
 
-> **I. If you stay on the current path**
+> **If you stay on the current path**
 >
 > Suppose everything goes smoothly — even better than expected.
 >
@@ -122,7 +122,7 @@ GPT even checked in to ask whether I was actually feeling depressed or having th
 >
 > Those things still have value — whether they are worth another few decades of your life is a separate question.
 >
-> **IV. Does life always have to keep climbing?**
+> **Does life always have to keep climbing?**
 >
 > It brings to mind John Maynard Keynes's 1930 essay, *Economic Possibilities for our Grandchildren*.
 >
@@ -148,9 +148,7 @@ Reading GPT's thoughts, I realized that life is not only unpredictable — it al
 
 In school, success is measured by grades; after graduation, by a respectable job and income; after starting a family, by the children's academic performance; and in old age, by what? Wife, wealth, children, rank, longevity — it all comes down to the same old checklist. When I sent that thought back to GPT, it gave the reply below, and it felt like the right place to bring this ten-year reflection to a close:
 
-> **Life requires not only the ability to press forward, but also the ability to close a chapter**
->
-> Nearly everything we are taught growing up trains the first ability:
+> Nearly everything we are taught growing up trains one kind of ability:
 >
 > how to overcome obstacles, how to persist, how to compete, how to score higher, how to get back up after failure.
 >
@@ -165,13 +163,7 @@ In school, success is measured by grades; after graduation, by a respectable job
 >
 > That is where the rules are familiar, the advantages are built up, the recognition lives, and the scorecard of self-worth is anchored.
 >
-> Which circles right back to Brooks.
->
 > **Sometimes what traps us is the very way of surviving that once helped us succeed.**
->
-> Seeing life in stages does not mean you must retire at a certain age, must travel, or must pursue a spiritual life — that would only swap in a new set of conventional rules.
->
-> It means keeping the right to choose a new main quest.
 
 As for the stories from Beijing, Hangzhou, and Shanghai — I think they deserve a piece of their own. I will leave them for another time.
 
